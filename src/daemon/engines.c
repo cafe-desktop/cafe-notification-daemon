@@ -57,7 +57,7 @@ static ThemeEngine* load_theme_engine(const char *name)
 	ThemeEngine* engine;
 	char* path;
 
-	path = g_module_build_path (ENGINES_DIR, name);
+	path = g_build_filename (ENGINES_DIR, name, NULL);
 
 	engine = g_new0(ThemeEngine, 1);
 	engine->ref_count = 1;
